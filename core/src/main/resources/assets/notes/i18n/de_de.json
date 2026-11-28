@@ -1,0 +1,16 @@
+{
+  "notes": {
+    "name": "Notes",
+    "description": "Erstelle und verwalte Notizen direkt im Spiel.",
+    "settings": {
+      "enabled": {
+        "name": "Aktiviert",
+        "description": "Aktiviert oder deaktiviert das Notes Addon für Laby Client."
+      },
+      "filterCurrentServer": {
+        "name": "Nur aktueller Server",
+        "description": "Zeigt nur Notizen für den Server an, auf dem du dich gerade befindest."
+      }
+    }
+  }
+}

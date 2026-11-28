@@ -1,0 +1,16 @@
+{
+  "notes": {
+    "name": "Notes",
+    "description": "Create and manage in-game notes.",
+    "settings": {
+      "enabled": {
+        "name": "Enabled",
+        "description": "Enables or disables the Notes addon."
+      },
+      "filterCurrentServer": {
+        "name": "Current server only",
+        "description": "Show only notes matching your current server."
+      }
+    }
+  }
+}
